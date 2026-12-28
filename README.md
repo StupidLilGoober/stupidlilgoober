@@ -17,5 +17,5 @@
 </details>
 <details>
   <summary>Discord Status</summary>
-  <img src="https://lanyard.cnrad.dev/api/1246426621641101363">
+  <img src="https://lanyard.cnrad.dev/api/1246426621641101363?showDisplayName=true">
 </details>
