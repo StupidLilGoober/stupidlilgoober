@@ -1,21 +1,24 @@
 # Dominic Kolp
 
-| [domkolp.com](https://domkolp.com) | [contact@domkolp.com](mailto:contact@domkolp.com) | [discord/stupidlilgoober](https://discord.com/users/1246426621641101363) |
-| :---: | :---: | :---: |
+<div align="center">
+  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/C_Logo.png/960px-C_Logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" height="100">
+  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Python-logo-notext.svg/960px-Python-logo-notext.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" height="100">
+  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Official_CSS_Logo.svg/960px-Official_CSS_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20250115194431" height="100">
+  <br> <a href="https://domkolp.com">domkolp.com</a>
+</div>
 
-<details>
-  <summary>About me</summary>
+<div align="center">
   <p>
-    I am a C and Python programmer. I can also make stuff in web technologies, but it's not my favorite
-    to do. I make tools and projects that I <em>personally</em> think I would find useful, cool, or fun.
-    You can find more stuff about me on my <a href="https://domkolp.com">website</a>.
+    I am a highschooler who programs in his freetime. When not writing scripts or creating random C++ projects, I am usually watching anime or playing a video game with my friends.
   </p>
-</details>
-<details>
-  <summary>Stats</summary>
-  <img src="profile-3d-contrib/profile-night-rainbow.svg" width="600">
-</details>
-<details>
-  <summary>Discord Status</summary>
-  <img src="https://lanyard.cnrad.dev/api/1246426621641101363?showDisplayName=true">
-</details>
+</div>
+
+## Projects
+
+* [CRT Vencord Theme](https://github.com/stupidlilgoober/crt-vencord-theme)
+* [Chess to RSS](https://github.com/stupidlilgoober/chesstorss)
+* [Conway's Wallpaper](https://github.com/stupidlilgoober/conways-wallpaper)
+
+## Contact Me
+
+You can contact me at my email address (contact@domkolp.com) or on Discord ([stupidlilgoober](https://discord.com/users/1246426621641101363)).
